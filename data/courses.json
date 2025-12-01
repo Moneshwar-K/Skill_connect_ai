@@ -1,0 +1,140 @@
+{
+  "programming": [
+    {
+      "title": "Data Structures and Algorithms",
+      "provider": "NPTEL",
+      "url": "https://nptel.ac.in/courses/106/102/106102064/",
+      "duration": "12 weeks",
+      "level": "Intermediate",
+      "category": "Programming",
+      "description": "Comprehensive course covering fundamental data structures and algorithms"
+    },
+    {
+      "title": "JavaScript Algorithms and Data Structures",
+      "provider": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+      "duration": "300 hours",
+      "level": "Intermediate",
+      "category": "Programming",
+      "description": "Learn JavaScript fundamentals and solve algorithmic challenges"
+    },
+    {
+      "title": "Python Programming",
+      "provider": "NPTEL",
+      "url": "https://nptel.ac.in/courses/106/106/106106145/",
+      "duration": "8 weeks",
+      "level": "Beginner",
+      "category": "Programming",
+      "description": "Introduction to Python programming language"
+    }
+  ],
+  "webDevelopment": [
+    {
+      "title": "React - The Complete Guide",
+      "provider": "YouTube",
+      "url": "https://youtube.com/watch?v=bMknfKXIFA8",
+      "duration": "12 hours",
+      "level": "Intermediate",
+      "category": "Frontend",
+      "description": "Complete React.js tutorial from basics to advanced concepts"
+    },
+    {
+      "title": "Node.js Tutorial for Beginners",
+      "provider": "YouTube",
+      "url": "https://youtube.com/watch?v=TlB_eWDSMt4",
+      "duration": "3 hours",
+      "level": "Beginner",
+      "category": "Backend",
+      "description": "Learn Node.js from scratch"
+    },
+    {
+      "title": "Full Stack Web Development",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/specializations/full-stack-react",
+      "duration": "6 months",
+      "level": "Intermediate",
+      "category": "Full Stack",
+      "description": "Complete full stack development with React and Node.js"
+    }
+  ],
+  "systemDesign": [
+    {
+      "title": "System Design Interview Preparation",
+      "provider": "YouTube",
+      "url": "https://youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX",
+      "duration": "10 hours",
+      "level": "Advanced",
+      "category": "System Design",
+      "description": "Comprehensive system design interview preparation"
+    },
+    {
+      "title": "Designing Data-Intensive Applications",
+      "provider": "YouTube",
+      "url": "https://youtube.com/playlist?list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ",
+      "duration": "15 hours",
+      "level": "Advanced",
+      "category": "System Design",
+      "description": "Learn about scalable system architecture"
+    }
+  ],
+  "cloud": [
+    {
+      "title": "AWS Cloud Practitioner",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/aws-cloud-practitioner-essentials",
+      "duration": "4 weeks",
+      "level": "Beginner",
+      "category": "Cloud",
+      "description": "Introduction to AWS cloud services"
+    },
+    {
+      "title": "Google Cloud Platform Fundamentals",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/gcp-fundamentals",
+      "duration": "3 weeks",
+      "level": "Beginner",
+      "category": "Cloud",
+      "description": "Learn Google Cloud Platform basics"
+    }
+  ],
+  "database": [
+    {
+      "title": "Database Management Systems",
+      "provider": "NPTEL",
+      "url": "https://nptel.ac.in/courses/106/105/106105175/",
+      "duration": "8 weeks",
+      "level": "Intermediate",
+      "category": "Database",
+      "description": "Comprehensive database management course"
+    },
+    {
+      "title": "SQL for Data Science",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/sql-for-data-science",
+      "duration": "4 weeks",
+      "level": "Beginner",
+      "category": "Database",
+      "description": "Learn SQL for data analysis and management"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Git and GitHub for Beginners",
+      "provider": "YouTube",
+      "url": "https://youtube.com/watch?v=RGOj5yH7evk",
+      "duration": "1 hour",
+      "level": "Beginner",
+      "category": "Tools",
+      "description": "Learn version control with Git and GitHub"
+    },
+    {
+      "title": "Docker Tutorial for Beginners",
+      "provider": "YouTube",
+      "url": "https://youtube.com/watch?v=3c-iBn73dDE",
+      "duration": "2 hours",
+      "level": "Intermediate",
+      "category": "Tools",
+      "description": "Learn containerization with Docker"
+    }
+  ]
+}
